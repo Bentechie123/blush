@@ -1,0 +1,23 @@
+body{display:flex;flex-direction:column;background:var(--panel-bg);color:var(--panel-ink);overflow:hidden}
+.pill{margin:16px 16px 0;height:52px;border-radius:26px;background:linear-gradient(#17131a,#3b3640);color:#fff;display:flex;align-items:center;gap:12px;padding:0 20px;box-shadow:0 6px 18px rgba(0,0,0,.35);flex:none}
+.pill svg{width:21px;height:21px;flex:none}
+.pill input{flex:1;min-width:0;background:none;border:0;outline:0;color:inherit;font:400 19px var(--font);caret-color:var(--tint)}
+.pill input::placeholder{color:rgba(255,255,255,.72)}
+#gear{font-size:18px;letter-spacing:1px;width:36px;height:36px;border-radius:18px}
+#gear:hover{background:rgba(255,255,255,.16)}
+#tabs{display:flex;gap:6px;padding:14px 18px 12px;overflow-x:auto;flex:none;border-bottom:1px solid rgba(255,255,255,.18)}
+#tabs::-webkit-scrollbar{display:none}
+#tabs button{white-space:nowrap;font-size:13px;padding:6px 13px;border-radius:14px;background:rgba(255,255,255,.14)}
+#tabs button:hover{background:rgba(255,255,255,.26)}
+#tabs button[aria-selected=true]{background:var(--tint);color:var(--on-tint)}
+#scroll{flex:1;overflow-y:auto;padding:14px 18px 22px}
+#scroll h2{font-size:13px;font-weight:500;margin:20px 8px 8px;padding-top:12px;border-top:1px solid rgba(255,255,255,.2)}
+.grid{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:8px 0}
+.app{display:grid;justify-items:center;gap:7px;padding:9px 4px;border-radius:14px;min-width:0;outline:0}
+.app .tile{--s:var(--size)}
+.app em{font-style:normal;font-size:12.5px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:0 4px;text-shadow:0 1px 3px rgba(0,0,0,.35)}
+.app:hover{background:rgba(255,255,255,.1)}.app.on{background:rgba(255,255,255,.24)}
+.app:active .tile{filter:brightness(.8)}
+.none{text-align:center;padding:90px 20px;font-size:15px}
+#scroll::-webkit-scrollbar{width:11px}
+#scroll::-webkit-scrollbar-thumb{background:rgba(255,255,255,.4);border-radius:6px;border:3px solid transparent;background-clip:padding-box}

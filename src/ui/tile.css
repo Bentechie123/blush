@@ -1,0 +1,15 @@
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font-family:var(--font,-apple-system,sans-serif);-webkit-user-select:none;user-select:none;cursor:default;-webkit-font-smoothing:antialiased}
+.tile{--s:60px;width:var(--s);height:var(--s);border-radius:calc(var(--s)*var(--tile-r));background:var(--tile);color:var(--glyph);
+  box-shadow:var(--shine),var(--lift);display:grid;place-items:center;overflow:hidden;flex:none;line-height:1}
+.tile svg{width:calc(var(--s)*var(--glyph-k));height:calc(var(--s)*var(--glyph-k));fill:currentColor}
+.tile .cut{width:100%;height:100%;background:var(--glyph);-webkit-mask-size:100% 100%}
+.tile .letter{font-size:calc(var(--s)*.5);font-weight:600}
+.tile .emoji{font-size:calc(var(--s)*var(--glyph-k)*.95);font-weight:400}
+.tile.real{background:none;box-shadow:none;overflow:visible}
+.tile.real img{width:122%;height:122%}
+.cal{display:grid;justify-items:center;gap:calc(var(--s)*.03)}
+.cal i{font-style:normal;font-size:calc(var(--s)*.19);font-weight:600}
+.cal b{font-size:calc(var(--s)*.5);font-weight:400;letter-spacing:-.03em}
+button{font:inherit;color:inherit;border:0;background:none;padding:0}

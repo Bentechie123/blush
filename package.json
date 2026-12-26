@@ -1,0 +1,19 @@
+{
+  "name": "blush",
+  "productName": "Blush",
+  "version": "1.0.0",
+  "description": "Recolour your Mac: tinted app icons, dock, app library and desktop widgets.",
+  "main": "src/main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/unit.test.js",
+    "test:app": "node test/app.test.js",
+    "build": "bash tools/build.sh"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "@phosphor-icons/core": "^2.1.1",
+    "electron": "^37.10.3"
+  }
+}

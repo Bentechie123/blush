@@ -1,0 +1,23 @@
+body{display:flex;overflow:hidden}
+body.bottom{align-items:flex-end;justify-content:center;padding-bottom:6px}
+body.left{align-items:center;justify-content:flex-start;padding-left:6px}
+body.right{align-items:center;justify-content:flex-end;padding-right:6px}
+#dock{display:flex;background:var(--dock-bg);border:1px solid rgba(255,255,255,.35);border-radius:calc(var(--base)*.36 + 6px);padding:7px;gap:var(--gap);box-shadow:0 6px 22px rgba(0,0,0,.22)}
+.bottom #dock{align-items:flex-end;height:calc(var(--base) + 20px)}
+.left #dock,.right #dock{flex-direction:column;width:calc(var(--base) + 20px)}
+.left #dock{align-items:flex-start}.right #dock{align-items:flex-end}
+.item{position:relative;display:block;flex:none;transition:opacity .15s}
+.bottom .item{padding-bottom:5px}.left .item{padding-left:5px}.right .item{padding-right:5px}
+.item.dragging{opacity:.35}
+.item.bounce .tile{animation:hop .45s ease-out 2}
+@keyframes hop{50%{transform:translateY(-14px)}}
+.item .dot{position:absolute;width:4px;height:4px;border-radius:2px;background:#fff;box-shadow:0 0 2px rgba(0,0,0,.7)}
+.bottom .dot{bottom:-3px;left:calc(50% - 2px)}.left .dot{left:-3px;top:calc(50% - 2px)}.right .dot{right:-3px;top:calc(50% - 2px)}
+.item .tip{position:absolute;white-space:nowrap;background:rgba(40,34,38,.92);color:#fff;font-size:13px;padding:4px 10px;border-radius:8px;opacity:0;pointer-events:none}
+.item:hover .tip{opacity:1}
+.bottom .tip{bottom:calc(100% + 9px);left:50%;transform:translateX(-50%)}
+.left .tip{left:calc(100% + 10px);top:50%;transform:translateY(-50%)}
+.right .tip{right:calc(100% + 10px);top:50%;transform:translateY(-50%)}
+hr{border:0;background:rgba(255,255,255,.45);flex:none;margin:0 3px;width:1px;height:calc(var(--base)*.8);margin-bottom:9px}
+.left hr,.right hr{width:calc(var(--base)*.8);height:1px;margin:3px 5px}
+@media(prefers-reduced-motion:reduce){.item.bounce .tile{animation:none}}

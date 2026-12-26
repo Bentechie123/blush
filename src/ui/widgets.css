@@ -1,0 +1,49 @@
+body{overflow:hidden}
+#desk{position:absolute;inset:0}
+.w{position:absolute;font-size:calc(10px*var(--w-k));width:15.8em;height:15.8em;border-radius:var(--w-r);background:var(--w-bg);color:var(--w-ink);
+  overflow:hidden;box-shadow:0 3px 14px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.28)}
+.w.m{width:33.2em}.w.l{width:33.2em;height:33.2em}
+.w.held{box-shadow:0 14px 34px rgba(0,0,0,.35);z-index:9}
+.in{position:absolute;inset:1.4em;display:flex;flex-direction:column}
+.in>*{flex:none}
+.sm{font-size:1.25em;font-weight:500}
+.big{font-size:4.6em;font-weight:300;line-height:1;letter-spacing:-.03em}
+.w svg{fill:currentColor;display:block}
+.end{margin-top:auto!important}
+.mid{align-items:center;justify-content:center;text-align:center}
+/* calendar */
+.days{display:grid;grid-template-columns:repeat(7,1fr);justify-items:center;flex:1!important;align-items:center;margin-top:.4em}
+.days span,.days b{font-size:.98em;font-weight:500;width:1.75em;height:1.75em;display:grid;place-items:center;border-radius:50%;font-variant-numeric:tabular-nums}
+.days .h{opacity:.75}.days .now{background:var(--w-ink);color:var(--w-on);font-weight:700}
+.l .days{font-size:1.9em}.m .calrow{display:grid;grid-template-columns:11em 1fr;gap:1.6em;height:100%}
+.calrow>div{display:flex;flex-direction:column}.calrow .big{font-size:6.4em}
+/* weather */
+.sky{width:2.2em;height:2.2em;margin-top:auto}
+.five{display:grid;grid-template-columns:repeat(5,1fr);margin-top:auto;text-align:center;font-size:1.15em;gap:.3em}
+.five svg{width:1.9em;height:1.9em;margin:.35em auto}
+.l .five{grid-template-columns:1fr;font-size:1.4em;gap:.55em;text-align:left}
+.l .five>div{display:grid;grid-template-columns:1fr 2.4em 3em 3em;align-items:center}.l .five svg{margin:0}
+.head{display:flex;justify-content:space-between}
+/* clock */
+.dial{width:100%;height:100%}
+.digits{font-size:4.3em;font-weight:300;letter-spacing:-.03em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.m .digits{font-size:7.4em}.l .digits{font-size:8em}
+/* bars */
+.bar{height:1em;border-radius:.5em;background:color-mix(in srgb,var(--w-ink) 26%,transparent);overflow:hidden;margin-top:.9em}
+.bar i{display:block;height:100%;border-radius:.5em;background:var(--w-ink)}
+.ico{width:2.6em;height:2.6em}
+/* notes and lists */
+textarea,.list input{font:500 1.45em/1.4 var(--font);color:inherit;background:none;border:0;outline:0;resize:none;width:100%;caret-color:var(--w-ink);user-select:text;-webkit-user-select:text;cursor:text;padding:0}
+textarea{flex:1!important;min-height:0}
+textarea::placeholder,.list input::placeholder{color:inherit;opacity:.65}
+.list{flex:1!important;overflow-y:auto;min-height:0;margin-top:.5em}
+.list::-webkit-scrollbar,textarea::-webkit-scrollbar{display:none}
+.task{display:flex;gap:.7em;align-items:flex-start;padding:.3em 0}
+.task button{width:1.7em;height:1.7em;border-radius:50%;border:.15em solid currentColor;flex:none;display:grid;place-items:center;margin-top:.1em}
+.task button svg{width:1.1em;height:1.1em}
+.task span{font-size:1.35em;font-weight:500;line-height:1.35;overflow-wrap:anywhere}
+.task.done span{text-decoration:line-through;opacity:.6}
+.photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.l .big{font-size:9em}.hello{font-size:2.5em;font-weight:600;line-height:1.15;overflow-wrap:anywhere}.s .hello{font-size:1.9em}
+.link{font-size:1.25em;font-weight:600;background:color-mix(in srgb,var(--w-ink) 22%,transparent);padding:.45em 1em;border-radius:1em;margin-top:.8em}
+.list.add{flex:none!important}
